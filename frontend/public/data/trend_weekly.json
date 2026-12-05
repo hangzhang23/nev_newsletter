@@ -1082,5 +1082,37 @@
         "count": 1
       }
     ]
+  },
+  {
+    "week": "W49",
+    "start": "2026-11-29",
+    "end": "2026-12-05",
+    "total": 6,
+    "byBrand": [
+      {
+        "brand": "深蓝汽车",
+        "count": 1
+      },
+      {
+        "brand": "魏牌",
+        "count": 1
+      },
+      {
+        "brand": "吉利银河",
+        "count": 1
+      },
+      {
+        "brand": "郑州日产",
+        "count": 1
+      },
+      {
+        "brand": "方程豹",
+        "count": 1
+      },
+      {
+        "brand": "别克",
+        "count": 1
+      }
+    ]
   }
 ]
