@@ -459,11 +459,11 @@
   },
   {
     "month": "2026-11",
-    "total": 43,
+    "total": 41,
     "priceBands": [
       {
         "band": "15-20万",
-        "count": 8
+        "count": 7
       },
       {
         "band": "10万内",
@@ -479,7 +479,7 @@
       },
       {
         "band": "30万以上",
-        "count": 7
+        "count": 6
       },
       {
         "band": "待公布",
@@ -493,7 +493,7 @@
       },
       {
         "type": "插混",
-        "count": 17
+        "count": 15
       },
       {
         "type": "增程",
@@ -514,32 +514,48 @@
         "count": 2
       },
       {
-        "brand": "领克",
+        "brand": "捷途",
         "count": 2
       },
       {
-        "brand": "捷途",
+        "brand": "宝马",
         "count": 2
       }
     ]
   },
   {
     "month": "2026-12",
-    "total": 3,
+    "total": 10,
     "priceBands": [
       {
         "band": "20-30万",
-        "count": 2
+        "count": 3
       },
       {
         "band": "30万以上",
+        "count": 5
+      },
+      {
+        "band": "10-15万",
+        "count": 1
+      },
+      {
+        "band": "15-20万",
         "count": 1
       }
     ],
     "powertrains": [
       {
         "type": "插混",
-        "count": 3
+        "count": 6
+      },
+      {
+        "type": "纯电",
+        "count": 2
+      },
+      {
+        "type": "增程",
+        "count": 2
       }
     ],
     "topBrands": [
@@ -553,6 +569,14 @@
       },
       {
         "brand": "别克",
+        "count": 1
+      },
+      {
+        "brand": "吉利",
+        "count": 1
+      },
+      {
+        "brand": "岚图",
         "count": 1
       }
     ]

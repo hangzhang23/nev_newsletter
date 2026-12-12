@@ -21,13 +21,13 @@
     "name": "吉利银河",
     "color": "#22C55E",
     "isPrimary": true,
-    "frequency": 7
+    "frequency": 8
   },
   {
     "name": "智己",
     "color": "#525252",
     "isPrimary": false,
-    "frequency": 7
+    "frequency": 8
   },
   {
     "name": "魏牌",
@@ -72,10 +72,28 @@
     "frequency": 5
   },
   {
+    "name": "岚图",
+    "color": "#525252",
+    "isPrimary": false,
+    "frequency": 5
+  },
+  {
+    "name": "极氪",
+    "color": "#14B8A6",
+    "isPrimary": true,
+    "frequency": 5
+  },
+  {
     "name": "红旗",
     "color": "#525252",
     "isPrimary": false,
     "frequency": 5
+  },
+  {
+    "name": "北京越野",
+    "color": "#525252",
+    "isPrimary": false,
+    "frequency": 4
   },
   {
     "name": "埃安",
@@ -102,12 +120,6 @@
     "frequency": 4
   },
   {
-    "name": "岚图",
-    "color": "#525252",
-    "isPrimary": false,
-    "frequency": 4
-  },
-  {
     "name": "捷途",
     "color": "#525252",
     "isPrimary": false,
@@ -117,12 +129,6 @@
     "name": "方程豹",
     "color": "#525252",
     "isPrimary": false,
-    "frequency": 4
-  },
-  {
-    "name": "极氪",
-    "color": "#14B8A6",
-    "isPrimary": true,
     "frequency": 4
   },
   {
@@ -163,12 +169,6 @@
   },
   {
     "name": "别克",
-    "color": "#525252",
-    "isPrimary": false,
-    "frequency": 3
-  },
-  {
-    "name": "北京越野",
     "color": "#525252",
     "isPrimary": false,
     "frequency": 3
