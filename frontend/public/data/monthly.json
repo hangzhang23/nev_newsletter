@@ -525,43 +525,59 @@
   },
   {
     "month": "2026-12",
-    "total": 10,
+    "total": 22,
     "priceBands": [
       {
         "band": "20-30万",
-        "count": 3
-      },
-      {
-        "band": "30万以上",
         "count": 5
       },
       {
+        "band": "30万以上",
+        "count": 8
+      },
+      {
         "band": "10-15万",
-        "count": 1
+        "count": 3
       },
       {
         "band": "15-20万",
+        "count": 2
+      },
+      {
+        "band": "待公布",
+        "count": 3
+      },
+      {
+        "band": "10万内",
         "count": 1
       }
     ],
     "powertrains": [
       {
-        "type": "插混",
-        "count": 6
+        "type": "纯电",
+        "count": 10
       },
       {
-        "type": "纯电",
-        "count": 2
+        "type": "插混",
+        "count": 8
       },
       {
         "type": "增程",
-        "count": 2
+        "count": 4
       }
     ],
     "topBrands": [
       {
         "brand": "郑州日产",
-        "count": 1
+        "count": 2
+      },
+      {
+        "brand": "岚图",
+        "count": 2
+      },
+      {
+        "brand": "魏牌",
+        "count": 2
       },
       {
         "brand": "方程豹",
@@ -569,14 +585,6 @@
       },
       {
         "brand": "别克",
-        "count": 1
-      },
-      {
-        "brand": "吉利",
-        "count": 1
-      },
-      {
-        "brand": "岚图",
         "count": 1
       }
     ]

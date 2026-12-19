@@ -3,19 +3,25 @@
     "name": "比亚迪",
     "color": "#EF4444",
     "isPrimary": true,
-    "frequency": 22
+    "frequency": 23
   },
   {
     "name": "鸿蒙智行",
     "color": "#A855F7",
     "isPrimary": true,
-    "frequency": 16
+    "frequency": 17
   },
   {
     "name": "零跑",
     "color": "#F97316",
     "isPrimary": true,
     "frequency": 12
+  },
+  {
+    "name": "魏牌",
+    "color": "#B45309",
+    "isPrimary": true,
+    "frequency": 9
   },
   {
     "name": "吉利银河",
@@ -30,10 +36,16 @@
     "frequency": 8
   },
   {
-    "name": "魏牌",
-    "color": "#B45309",
+    "name": "一汽-大众",
+    "color": "#64748B",
     "isPrimary": true,
-    "frequency": 7
+    "frequency": 6
+  },
+  {
+    "name": "五菱",
+    "color": "#EAB308",
+    "isPrimary": true,
+    "frequency": 6
   },
   {
     "name": "吉利",
@@ -54,28 +66,16 @@
     "frequency": 6
   },
   {
+    "name": "岚图",
+    "color": "#525252",
+    "isPrimary": false,
+    "frequency": 6
+  },
+  {
     "name": "理想",
     "color": "#A3E635",
     "isPrimary": true,
     "frequency": 6
-  },
-  {
-    "name": "一汽-大众",
-    "color": "#64748B",
-    "isPrimary": true,
-    "frequency": 5
-  },
-  {
-    "name": "五菱",
-    "color": "#EAB308",
-    "isPrimary": true,
-    "frequency": 5
-  },
-  {
-    "name": "岚图",
-    "color": "#525252",
-    "isPrimary": false,
-    "frequency": 5
   },
   {
     "name": "极氪",
@@ -87,6 +87,12 @@
     "name": "红旗",
     "color": "#525252",
     "isPrimary": false,
+    "frequency": 5
+  },
+  {
+    "name": "蔚来",
+    "color": "#0EA5E9",
+    "isPrimary": true,
     "frequency": 5
   },
   {
@@ -141,12 +147,6 @@
     "name": "腾势",
     "color": "#525252",
     "isPrimary": false,
-    "frequency": 4
-  },
-  {
-    "name": "蔚来",
-    "color": "#0EA5E9",
-    "isPrimary": true,
     "frequency": 4
   },
   {
@@ -276,6 +276,12 @@
     "frequency": 2
   },
   {
+    "name": "郑州日产",
+    "color": "#525252",
+    "isPrimary": false,
+    "frequency": 2
+  },
+  {
     "name": "长城",
     "color": "#525252",
     "isPrimary": false,
@@ -313,6 +319,12 @@
   },
   {
     "name": "上汽名爵",
+    "color": "#525252",
+    "isPrimary": false,
+    "frequency": 1
+  },
+  {
+    "name": "上汽智己",
     "color": "#525252",
     "isPrimary": false,
     "frequency": 1
@@ -373,6 +385,12 @@
   },
   {
     "name": "奇瑞iCAR",
+    "color": "#525252",
+    "isPrimary": false,
+    "frequency": 1
+  },
+  {
+    "name": "奇瑞威麟",
     "color": "#525252",
     "isPrimary": false,
     "frequency": 1
@@ -474,7 +492,7 @@
     "frequency": 1
   },
   {
-    "name": "郑州日产",
+    "name": "赛豆科技",
     "color": "#525252",
     "isPrimary": false,
     "frequency": 1

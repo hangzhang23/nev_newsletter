@@ -1111,7 +1111,7 @@
     "week": "W50",
     "start": "2026-12-06",
     "end": "2026-12-12",
-    "total": 7,
+    "total": 6,
     "byBrand": [
       {
         "brand": "吉利",
@@ -1134,11 +1134,63 @@
         "count": 1
       },
       {
+        "brand": "领克",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "week": "W51",
+    "start": "2026-12-13",
+    "end": "2026-12-19",
+    "total": 13,
+    "byBrand": [
+      {
+        "brand": "魏牌",
+        "count": 2
+      },
+      {
+        "brand": "郑州日产",
+        "count": 1
+      },
+      {
+        "brand": "岚图",
+        "count": 1
+      },
+      {
+        "brand": "鸿蒙智行",
+        "count": 1
+      },
+      {
+        "brand": "赛豆科技",
+        "count": 1
+      },
+      {
+        "brand": "奇瑞威麟",
+        "count": 1
+      },
+      {
+        "brand": "比亚迪",
+        "count": 1
+      },
+      {
+        "brand": "一汽-大众",
+        "count": 1
+      },
+      {
+        "brand": "上汽智己",
+        "count": 1
+      },
+      {
         "brand": "极氪",
         "count": 1
       },
       {
-        "brand": "领克",
+        "brand": "五菱",
+        "count": 1
+      },
+      {
+        "brand": "蔚来",
         "count": 1
       }
     ]
